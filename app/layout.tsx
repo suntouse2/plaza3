@@ -52,6 +52,7 @@ export const metadata: Metadata = {
     // Подтверждение домена в AuraPay
     other: {
       AURAPAY_VXO36QWcNvI6DcBO: "undefined",
+      verification: "009389017f831ea71b6a861c565388",
     },
   },
 };
